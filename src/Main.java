@@ -16,7 +16,7 @@ System.out.println(minutes+" минут");
 float buckwheatKg = 2;
 System.out.println(buckwheatKg+" кг гречки");
 float onePortion = buckwheatKg / 5;
-System.out.println(" Порция гречки весит" + onePortion + "кг");
+System.out.println(" 1 Порция гречки весит" + onePortion + "кг");
 
 byte cat = 3;
 short doge = 11;
